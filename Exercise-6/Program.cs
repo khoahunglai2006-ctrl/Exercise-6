@@ -8,8 +8,8 @@ class Program
 
     static void Main(string[] args)
     {
-        //ex1_1();
-        //ex1_2();
+        ex1_1();
+        ex1_2();
         ex2();
     }
     static void ex1_1()
